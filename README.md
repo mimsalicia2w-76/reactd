@@ -1,1 +1,1 @@
-# react
+# @thirdweb-dev/react
