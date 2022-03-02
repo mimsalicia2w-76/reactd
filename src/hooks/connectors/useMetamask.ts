@@ -6,13 +6,13 @@ export function useMetamask() {
   if (connectors.loading) {
     return () => Promise.reject("Metamask connector not ready to be used, yet");
   }
-  const injectedConnector = connectors.data.connectors.find(
-    (c) => c.id === "injected",
+  const connector = connectors.data.connectors.find(
+    (c) => c.id === "walletConnect",
   );
   invariant(
-    injectedConnector,
+    connector,
     "Metamask connector not found, please make sure it is provided to your <ThirdwebProvider />",
   );
 
-  return () => connect(injectedConnector);
+  return () => connect(connector);
 }
