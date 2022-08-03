@@ -7,7 +7,7 @@
 > This API is provided as a preview for developers and may change based on feedback that we receive. Do not use this API in a production environment.
 > 
 
-The parameters to pass to the nft mint and transfer functions.
+The parameters to pass to the NFT transfer functions.
 
 <b>Signature:</b>
 
